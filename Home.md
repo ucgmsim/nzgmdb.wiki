@@ -18,4 +18,8 @@ The pipeline is split into many small subtasks which are described briefly below
 12. **Merge flatfiles** (Merges all flatfiles to ensure to remove filtered entries and split IM results per component into different flatfiles)
 
 Currently GMC can't be run with the rest of the pipeline and requires a different environment to run.
-Therefore the pipeline is split into 3 sections (Pre GMC, GMC, Post GMC) where Pre GMC automates 1 - 6 and Post GMC automates 8 - 12
+Therefore the pipeline is split into 3 sections (Pre GMC, GMC, Post GMC) where Pre GMC automates 1 - 6 and Post GMC automates 8 - 12 as shown in the image below.
+
+![NZGMDB v2](https://github.com/ucgmsim/nzgmdb/assets/33056240/30cd6174-a018-412f-8756-8d7a1e7ae262)
+
+
