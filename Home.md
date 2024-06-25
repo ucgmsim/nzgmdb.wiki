@@ -4,7 +4,7 @@ This wiki will explain all the processes and steps of the pipeline in details fr
 
 # Overview
 The pipeline is split into many small subtasks which are described briefly below
-1. **Fetching site table** (Gets all the sites in the NZ network domain + SNZO and gathers data such as Vs30 and basin info)
+1. **[Fetching Site Table](https://github.com/ucgmsim/nzgmdb/wiki/Fetching-site-table)** (Gets all the sites in the NZ network domain + SNZO and gathers data such as Vs30 and basin info)
 2. **Parse Geonet** (Gets all mseed files from Geonet and starts the earthquake source table)
 3. **Add Tectonic domain** (Adds the tectonic type to the earthquake source table)
 4. **Phase Arrival** (Generates the P and S Wave arrival times for records using a custom P wave picker and the inclusion of Geonet pick data)
