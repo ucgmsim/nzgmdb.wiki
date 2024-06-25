@@ -26,4 +26,18 @@ Therefore the pipeline is split into 3 sections (Pre GMC, GMC, Post GMC) where P
 Below explain the file structure of the current NZGMDB after a successful run of the pipeline. This will also go over filename conventions.
 
 ## Top Level
-The top level 
+The top level has 4 folders:
+1. **flatfiles** (This contains all the csv data files for all records as well as skipped record information)
+2. **IM** (Contains all the IM.csv files that are computed per record processed)
+3. **snr_fas** (Contains all the snr_fas.csv files computed per record where there is a phase arrival)
+4. **waveforms** (Holds all the mseed and text files for raw and processed records)
+
+### Lower Levels
+**IM**, **snr_fas** and **waveforms** have then a structure that is very similar underneath.
+This is followed by a year folder such as "2022" and then an event folder which is the same as the evid such as "2022p002924".
+
+After that it differs between as **IM** stores IM.csv files in the event folder per record with the naming convention evid_station_channel_location_IM.csv for example "2022p002924_DCZ_HN_20_IM.csv".
+
+**snr_fas** is similar in which the same naming convention is used except with the suffix snr_fas.csv for example "2022p002924_DCZ_HN_20_snr_fas.csv" and are placed in the event directory too.
+
+For **waveforms** under the event directory you then get 2 folders, **mseed** and **processed** where **mseed** contains the raw record data for all 3 components in a obspy Stream format. Filenames in the **mseed** directory are the same as IM and snr_fas except the changed suffix for just the record id and the file extension being .mseed for example "2022p002924_DCZ_HN_20.mseed". Under **processed** for each record that passes processing will get 3 files for each component 000 090 and ver. These are now a replacement of the files extensions for example "2022p002924_DCZ_HN_20.000" 2022p002924_DCZ_HN_20.090" "2022p002924_DCZ_HN_20.ver" and are all text files containing waveform data
