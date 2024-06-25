@@ -1,5 +1,8 @@
 This page describes the process that occurs during the fetching site table step of the NZGMDB Pipeline.
 
+# Prerequisites
+Does not require any
+
 # Process
 We utilize the FDSN Clients from obspy to fetch simple station information such as the network code, station code, lat, lon and elevation values. The "GEONET" client is used to obtain all of the stations in NZ and the "IRIS" client is used to fetch the single station SNZO.
 
