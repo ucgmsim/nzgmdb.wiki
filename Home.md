@@ -22,4 +22,8 @@ Therefore the pipeline is split into 3 sections (Pre GMC, GMC, Post GMC) where P
 
 ![NZGMDB v2](https://github.com/ucgmsim/nzgmdb/assets/33056240/30cd6174-a018-412f-8756-8d7a1e7ae262)
 
+# File Structure
+Below explain the file structure of the current NZGMDB after a successful run of the pipeline. This will also go over filename conventions.
 
+## Top Level
+The top level 
