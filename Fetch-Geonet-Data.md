@@ -1,0 +1,1 @@
+Gets geonet data as mseeds
