@@ -40,6 +40,8 @@ If there is no data for this window or for the given network station with channe
 Another way the records can be skipped is if the file is too small then Obspy throws and error for the given network and station which is caught.
 Another issue that occurs is an incomplete read, this can often be resolved by trying again. To implement this a max retires of 3 was added and if the incomplete read happens 3 times then it will skip the given station for that event.
 
+Code can be found here (https://github.com/ucgmsim/nzgmdb/blob/d020c6e32a76c156c1c58ded49ca7f4c76ee0f5d/nzgmdb/mseed_management/creation.py#L19)
+
 ## Filtering Waveforms
 After the waveform is fetched and split into the different channels and locations for individual Streams of 3 components a filter is applied to them which is the gmprocess ClipNet. If the waveform has a higher clip value from the output of the ClipNet then the threshold value of 0.2 then the record is skipped.
 
@@ -48,7 +50,5 @@ If all of the following succeeds then the Stream object is saved in the format e
 
 ## Station Magnitude Table
 
-
-Code can be found here (https://github.com/ucgmsim/nzgmdb/blob/d020c6e32a76c156c1c58ded49ca7f4c76ee0f5d/nzgmdb/mseed_management/creation.py#L19)
 
 # Output
