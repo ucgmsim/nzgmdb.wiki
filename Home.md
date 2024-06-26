@@ -10,12 +10,12 @@ The pipeline is split into many small subtasks which are described briefly below
 4. **[Phase Arrival](https://github.com/ucgmsim/nzgmdb/wiki/Phase-Arrival)** (Generates the P and S Wave arrival times for records using a custom P wave picker and the inclusion of Geonet pick data)
 5. **[Calculate SNR](https://github.com/ucgmsim/nzgmdb/wiki/Calculate-SNR)** (Computes SNR and FAS Intensity Measure files)
 6. **[Calculate Fmax](https://github.com/ucgmsim/nzgmdb/wiki/Calculate-Fmax)** (Computes Fmax from SNR data)
-7. **GMC** (Machine Learning Model to classify records and produce Fmin)
-8. **Process records** (Filters records based on GMC results and performs wave processing to turn mseeds into text files)
-9. **IM Calculation** (Performs Intensity Measure Calculations such as pSA etc.)
-10. **Merge IM results** (Merges all IM result files together and applies a Ds595 filter)
-11. **Calculate Distances** (Determines correct nodal plane, calculates rrup values for propagation table)
-12. **Merge flatfiles** (Merges all flatfiles to ensure to remove filtered entries and split IM results per component into different flatfiles)
+7. **[GMC](https://github.com/ucgmsim/nzgmdb/wiki/GMC)** (Machine Learning Model to classify records and produce Fmin)
+8. **[Process records](https://github.com/ucgmsim/nzgmdb/wiki/Process-Records)** (Filters records based on GMC results and performs wave processing to turn mseeds into text files)
+9. **[IM Calculation](https://github.com/ucgmsim/nzgmdb/wiki/IM-Calculation)** (Performs Intensity Measure Calculations such as pSA etc.)
+10. **[Merge IM results](https://github.com/ucgmsim/nzgmdb/wiki/Merge-IM-Results)** (Merges all IM result files together and applies a Ds595 filter)
+11. **[Calculate Distances](https://github.com/ucgmsim/nzgmdb/wiki/Calculate-Distances)** (Determines correct nodal plane, calculates rrup values for propagation table)
+12. **[Merge flatfiles](https://github.com/ucgmsim/nzgmdb/wiki/Merge-Flatfiles)** (Merges all flatfiles to ensure to remove filtered entries and split IM results per component into different flatfiles)
 
 Currently GMC can't be run with the rest of the pipeline and requires a different environment to run.
 Therefore the pipeline is split into 3 sections (Pre GMC, GMC, Post GMC) where Pre GMC automates 1 - 6 and Post GMC automates 8 - 12 as shown in the image below.
