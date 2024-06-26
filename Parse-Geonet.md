@@ -49,6 +49,15 @@ After the waveform is fetched and split into the different channels and location
 If all of the following succeeds then the Stream object is saved in the format evid_station_channel_location.mseed in the waveforms directory.
 
 ## Station Magnitude Table
+For every station magnitude line the station magnitude is obtained from the Z channel preferred where the first 2 channel codes match if possible otherwise will try any channel that matches the first 2 and if not it's set to None and the type is set to the pref_mag_type
 
+Code can be found here (https://github.com/ucgmsim/nzgmdb/blob/d020c6e32a76c156c1c58ded49ca7f4c76ee0f5d/nzgmdb/data_retrieval/geonet.py#L323)
 
 # Output
+Creates the earthquake source table with columns shown in the screenshot below.
+
+![image](https://github.com/ucgmsim/nzgmdb/assets/33056240/f0670ce5-020d-41f0-9951-15fe16eba060)
+
+Station Magnitude table with the following columns shown in the screen shot below.
+
+![image](https://github.com/ucgmsim/nzgmdb/assets/33056240/66386083-124f-4a37-b1ab-8ed0a6e48f52)
