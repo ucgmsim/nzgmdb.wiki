@@ -17,7 +17,8 @@ Regions are based on this
 df_b = df[(df.depth >= d_s) & (df.depth <= d_d)]
 df_c = df[(df.depth > d_d)]`
 
-Then the regions are used with a horizontal and vertical threshold from each lat lon to each point on the region and depth to determine the tect class
+Then the regions are used with a horizontal and vertical threshold from each lat lon to each point on the region and depth to determine the tect class.
+
 `Region A (vertical prism offshore of seismogenic zone of fault plane):
 depth<60km: 'Outer rise'
 depth>=60km: 'Slab'
