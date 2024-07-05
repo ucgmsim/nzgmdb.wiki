@@ -43,7 +43,7 @@ After that it differs between as **IM** stores IM.csv files in the event folder 
 For **waveforms** under the event directory you then get 2 folders, **mseed** and **processed** where **mseed** contains the raw record data for all 3 components in a obspy Stream format. Filenames in the **mseed** directory are the same as IM and snr_fas except the changed suffix for just the record id and the file extension being .mseed for example "2022p002924_DCZ_HN_20.mseed". Under **processed** for each record that passes processing will get 3 files for each component 000 090 and ver. These are now a replacement of the files extensions for example "2022p002924_DCZ_HN_20.000" 2022p002924_DCZ_HN_20.090" "2022p002924_DCZ_HN_20.ver" and are all text files containing waveform data
 
 **flatfiles** contains a bunch of csv files that will be breifly explained below
-1. **earthquake_source_table_complete.csv** Holds all of the event source data for each event that has records in the final output for Intensity Measures that passed all processing.
+1. **earthquake_source_table.csv** Holds all of the event source data for each event that has records in the final output for Intensity Measures that passed all processing.
 2. **fmax.csv** Holds the max frequency data per record per component 000, 090, ver
 3. **fmax_skipped_records.csv** Holds the records that were skipped during the fmax processing step of the pipeline
 4. **gmc_predictions.csv** Holds the score values and min frequency values for each record and component
