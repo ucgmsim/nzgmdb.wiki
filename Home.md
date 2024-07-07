@@ -14,13 +14,14 @@ The pipeline is split into many small subtasks which are described briefly below
 8. **[Process records](https://github.com/ucgmsim/nzgmdb/wiki/Process-Records)** (Filters records based on GMC results and performs wave processing to turn mseeds into text files)
 9. **[IM Calculation](https://github.com/ucgmsim/nzgmdb/wiki/IM-Calculation)** (Performs Intensity Measure Calculations such as pSA etc.)
 10. **[Merge IM results](https://github.com/ucgmsim/nzgmdb/wiki/Merge-IM-Results)** (Merges all IM result files together and applies a Ds595 filter)
-11. **[Calculate Distances](https://github.com/ucgmsim/nzgmdb/wiki/Calculate-Distances)** (Determines correct nodal plane, calculates rrup values for propagation table)
+11. **[Calculate Distances](https://github.com/ucgmsim/nzgmdb/wiki/Calculate-Distances)** (Determines correct nodal plane[ccldpy.py](..%2F..%2F..%2Flocal%2Fgmdb%2Ffinite%20fault%2Fccldpy.py), ca[ccldpy.py](..%2F..%2F..%2Flocal%2Fgmdb%2Ffinite%20fault%2Fccldpy.py)lculates rrup values for propagation table)
 12. **[Merge flatfiles](https://github.com/ucgmsim/nzgmdb/wiki/Merge-Flatfiles)** (Merges all flatfiles to ensure to remove filtered entries and split IM results per component into different flatfiles)
 
 Currently GMC can't be run with the rest of the pipeline and requires a different environment to run.
 Therefore the pipeline is split into 3 sections (Pre GMC, GMC, Post GMC) where Pre GMC automates 1 - 6 and Post GMC automates 8 - 12 as shown in the image below.
 
-![NZGMDB v2](https://github.com/ucgmsim/nzgmdb/assets/33056240/30cd6174-a018-412f-8756-8d7a1e7ae262)
+[//]: # (![NZGMDB v2]&#40;https://github.com/ucgmsim/nzgmdb/assets/33056240/30cd6174-a018-412f-8756-8d7a1e7ae262&#41;)
+(/images/pipeline.png)
 
 # File Structure
 Below explain the file structure of the current NZGMDB after a successful run of the pipeline. This will also go over filename conventions.
