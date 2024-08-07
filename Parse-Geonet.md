@@ -4,8 +4,8 @@ Fetches geonet data as mseed files for waveform data. Also produces the earthqua
 site_table_basin.csv in the flatfile directory
 
 # Process
-Given a date range the code now fetches directly from geonet the earthquakes that have occurred during that timeframe with a min and max mag of 4, 10 respectively.
-The FDSN Client is then used to fetch more event data such as the datetime, lat, lon, depth etc.
+Given a date range the code now fetches directly from geonet the earthquakes that have occurred during that timeframe with a min and max magnitude of 4, 10 respectively.
+The FDSN Client is then used to fetch more event data such as the datetime, lat, lon, depth etc. Uses the site_table_basin.csv to get the Vs30 values for the stations.
 
 ## Preferred Magnitude
 The preferred magnitude is then determined by the following:
@@ -56,8 +56,8 @@ Code can be found here (https://github.com/ucgmsim/nzgmdb/blob/d020c6e32a76c156c
 # Output
 Creates the earthquake source table with columns shown in the screenshot below.
 
-![image](https://github.com/ucgmsim/nzgmdb/assets/33056240/f0670ce5-020d-41f0-9951-15fe16eba060)
+![](images/parse_geonet_eq_table.png)
 
 Station Magnitude table with the following columns shown in the screen shot below.
 
-![image](https://github.com/ucgmsim/nzgmdb/assets/33056240/66386083-124f-4a37-b1ab-8ed0a6e48f52)
+![](images/parse_geonet_sta_table.png)

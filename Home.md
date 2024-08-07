@@ -2,6 +2,7 @@
 
 This wiki will explain all the processes and steps of the pipeline in details from start to finish.
 
+
 # Overview
 The pipeline is split into many small subtasks which are described briefly below
 1. **[Fetching Site Table](https://github.com/ucgmsim/nzgmdb/wiki/Fetching-site-table)** (Gets all the sites in the NZ network domain + SNZO and gathers data such as Vs30 and basin info)
@@ -14,13 +15,13 @@ The pipeline is split into many small subtasks which are described briefly below
 8. **[Process records](https://github.com/ucgmsim/nzgmdb/wiki/Process-Records)** (Filters records based on GMC results and performs wave processing to turn mseeds into text files)
 9. **[IM Calculation](https://github.com/ucgmsim/nzgmdb/wiki/IM-Calculation)** (Performs Intensity Measure Calculations such as pSA etc.)
 10. **[Merge IM results](https://github.com/ucgmsim/nzgmdb/wiki/Merge-IM-Results)** (Merges all IM result files together and applies a Ds595 filter)
-11. **[Calculate Distances](https://github.com/ucgmsim/nzgmdb/wiki/Calculate-Distances)** (Determines correct nodal plane, calculates rrup values for propagation table)
+11. **[Calculate Distances](https://github.com/ucgmsim/nzgmdb/wiki/Calculate-Distances)** (Determines correct nodal plane to calculate rrup values for the propagation table)
 12. **[Merge flatfiles](https://github.com/ucgmsim/nzgmdb/wiki/Merge-Flatfiles)** (Merges all flatfiles to ensure to remove filtered entries and split IM results per component into different flatfiles)
 
 Currently GMC can't be run with the rest of the pipeline and requires a different environment to run.
 Therefore the pipeline is split into 3 sections (Pre GMC, GMC, Post GMC) where Pre GMC automates 1 - 6 and Post GMC automates 8 - 12 as shown in the image below.
 
-![NZGMDB v2](https://github.com/ucgmsim/nzgmdb/assets/33056240/30cd6174-a018-412f-8756-8d7a1e7ae262)
+![](images/pipeline.png)
 
 # File Structure
 Below explain the file structure of the current NZGMDB after a successful run of the pipeline. This will also go over filename conventions.
@@ -31,6 +32,8 @@ The top level has 4 folders:
 2. **IM** (Contains all the IM.csv files that are computed per record processed)
 3. **snr_fas** (Contains all the snr_fas.csv files computed per record where there is a phase arrival)
 4. **waveforms** (Holds all the mseed and text files for raw and processed records)
+
+![](images/file_structure.png)
 
 ### Lower Levels
 **IM**, **snr_fas** and **waveforms** have then a structure that is very similar underneath.
